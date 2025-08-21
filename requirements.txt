@@ -1,0 +1,6 @@
+flask
+pandas
+python-dotenv
+qrcode
+reportlab
+openpyxl
